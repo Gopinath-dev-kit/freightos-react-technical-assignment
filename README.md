@@ -1,0 +1,1 @@
+# freightos-react-technical-assignment
